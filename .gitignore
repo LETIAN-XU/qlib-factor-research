@@ -1,0 +1,11 @@
+*
+!/config.py
+!/models.py
+!/requirements.txt
+!/README.md
+!/pipeline.py
+!/signal_norm.py
+!/demo.py
+!/backtest.py
+!/ic_monitor.py
+!/.gitignore

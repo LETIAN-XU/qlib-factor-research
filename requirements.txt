@@ -1,0 +1,6 @@
+pyqlib>=0.9.7
+numpy
+pandas
+lightgbm
+xgboost
+scikit-learn
